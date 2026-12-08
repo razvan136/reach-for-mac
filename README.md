@@ -2,7 +2,7 @@
 
 # <img src="Resources/READMEIcon.png" width="48" height="48" align="absmiddle" alt=""> Reach for Mac
 
-— by [razvan136](https://github.com/razvan136)
+[razvan136](https://github.com/razvan136)
 
 </div>
 
